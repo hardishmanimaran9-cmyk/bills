@@ -1,0 +1,589 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "barcode": "8909001",
+      "name": "Corsair Vengeance 16GB DDR5 RAM",
+      "batch": "RAM-DDR5-16-CV",
+      "stock": 19,
+      "reorderPoint": 6,
+      "mrp": 4890,
+      "cost": 3950,
+      "gstRate": 18,
+      "expiry": "Lifetime warranty"
+    },
+    {
+      "id": 2,
+      "barcode": "8909002",
+      "name": "Samsung 980 NVMe SSD 1TB",
+      "batch": "SSD-NVME-1TB-S98",
+      "stock": 10,
+      "reorderPoint": 7,
+      "mrp": 6490,
+      "cost": 5320,
+      "gstRate": 18,
+      "expiry": "5 year warranty"
+    },
+    {
+      "id": 3,
+      "barcode": "8909003",
+      "name": "ASUS Prime B760M Motherboard",
+      "batch": "MB-B760M-AP",
+      "stock": 4,
+      "reorderPoint": 4,
+      "mrp": 11250,
+      "cost": 9300,
+      "gstRate": 18,
+      "expiry": "3 year warranty"
+    },
+    {
+      "id": 4,
+      "barcode": "8909004",
+      "name": "Logitech G102 Gaming Mouse",
+      "batch": "MOU-G102-LG",
+      "stock": 35,
+      "reorderPoint": 12,
+      "mrp": 1695,
+      "cost": 1180,
+      "gstRate": 18,
+      "expiry": "2 year warranty"
+    },
+    {
+      "id": 5,
+      "barcode": "8909005",
+      "name": "HP K500F USB Keyboard",
+      "batch": "KEY-K500F-HP",
+      "stock": 26,
+      "reorderPoint": 10,
+      "mrp": 899,
+      "cost": 610,
+      "gstRate": 18,
+      "expiry": "1 year warranty"
+    },
+    {
+      "id": 6,
+      "barcode": "8909006",
+      "name": "Dell 24 Inch FHD Monitor",
+      "batch": "MON-24FHD-DELL",
+      "stock": 7,
+      "reorderPoint": 3,
+      "mrp": 12490,
+      "cost": 10100,
+      "gstRate": 18,
+      "expiry": "3 year warranty"
+    },
+    {
+      "id": 7,
+      "barcode": "8909007",
+      "name": "Cooler Master 550W SMPS",
+      "batch": "PSU-550W-CM",
+      "stock": 11,
+      "reorderPoint": 5,
+      "mrp": 3990,
+      "cost": 3150,
+      "gstRate": 18,
+      "expiry": "5 year warranty"
+    },
+    {
+      "id": 8,
+      "barcode": "8909008",
+      "name": "Ant Esports RGB Cabinet",
+      "batch": "CAB-RGB-AE",
+      "stock": 8,
+      "reorderPoint": 4,
+      "mrp": 3490,
+      "cost": 2650,
+      "gstRate": 18,
+      "expiry": "1 year warranty"
+    },
+    {
+      "id": 9,
+      "barcode": "8909009",
+      "name": "Intel Core i5 Processor",
+      "batch": "CPU-I5-12400F",
+      "stock": 6,
+      "reorderPoint": 3,
+      "mrp": 13990,
+      "cost": 12100,
+      "gstRate": 18,
+      "expiry": "3 year warranty"
+    },
+    {
+      "id": 10,
+      "barcode": "8909010",
+      "name": "TP-Link USB WiFi Adapter",
+      "batch": "NET-WIFI-TPL",
+      "stock": 21,
+      "reorderPoint": 8,
+      "mrp": 799,
+      "cost": 510,
+      "gstRate": 18,
+      "expiry": "3 year warranty"
+    },
+    {
+      "id": 11,
+      "barcode": "8909011",
+      "name": "Lenovo 65W Laptop Charger",
+      "batch": "CHR-65W-LNV",
+      "stock": 14,
+      "reorderPoint": 6,
+      "mrp": 1890,
+      "cost": 1280,
+      "gstRate": 18,
+      "expiry": "1 year warranty"
+    },
+    {
+      "id": 12,
+      "barcode": "8909012",
+      "name": "HDMI 2.1 Cable 2M",
+      "batch": "CBL-HDMI21-2M",
+      "stock": 42,
+      "reorderPoint": 15,
+      "mrp": 399,
+      "cost": 155,
+      "gstRate": 18,
+      "expiry": "6 month warranty"
+    },
+    {
+      "id": 13,
+      "barcode": "8909013",
+      "name": "Kingston SATA SSD 480GB",
+      "batch": "SSD-SATA-480-KG",
+      "stock": 16,
+      "reorderPoint": 9,
+      "mrp": 2890,
+      "cost": 2280,
+      "gstRate": 18,
+      "expiry": "3 year warranty"
+    },
+    {
+      "id": 14,
+      "barcode": "8909014",
+      "name": "Arctic 120mm Cooling Fan",
+      "batch": "FAN-120-AR",
+      "stock": 28,
+      "reorderPoint": 10,
+      "mrp": 690,
+      "cost": 390,
+      "gstRate": 18,
+      "expiry": "1 year warranty"
+    },
+    {
+      "id": 15,
+      "barcode": "8909021",
+      "name": "Crucial DDR4 8GB RAM",
+      "batch": "RAM-DDR4-8-CR",
+      "stock": 40,
+      "reorderPoint": 8,
+      "mrp": 1990,
+      "cost": 1450,
+      "gstRate": 18,
+      "expiry": "Lifetime warranty"
+    },
+    {
+      "id": 16,
+      "barcode": "8909022",
+      "name": "WD Blue NVMe SSD 500GB",
+      "batch": "SSD-NVME-500-WD",
+      "stock": 33,
+      "reorderPoint": 6,
+      "mrp": 3490,
+      "cost": 2650,
+      "gstRate": 18,
+      "expiry": "5 year warranty"
+    },
+    {
+      "id": 17,
+      "barcode": "8909023",
+      "name": "USB-C Multiport Hub",
+      "batch": "HUB-USBC-7IN1",
+      "stock": 24,
+      "reorderPoint": 5,
+      "mrp": 1790,
+      "cost": 1150,
+      "gstRate": 18,
+      "expiry": "1 year warranty"
+    }
+  ],
+  "customers": [
+    {
+      "id": 1,
+      "name": "Walk-in Customer",
+      "phone": "-",
+      "creditLimit": 0,
+      "whatsappOptIn": false
+    },
+    {
+      "id": 2,
+      "name": "SURYA",
+      "phone": "+91 93424 02904",
+      "creditLimit": 75000,
+      "whatsappOptIn": true
+    },
+    {
+      "id": 3,
+      "name": "HARDISH",
+      "phone": "+91 93609 29997",
+      "creditLimit": 90000,
+      "whatsappOptIn": true
+    },
+    {
+      "id": 4,
+      "name": "Corporate IT Desk",
+      "phone": "+91 90030 30303",
+      "creditLimit": 250000,
+      "whatsappOptIn": true
+    }
+  ],
+  "invoices": [
+    {
+      "id": 1,
+      "invoiceNo": "INV-1001",
+      "status": "CANCELLED",
+      "subtotal": 12980,
+      "customerId": 2,
+      "grandTotal": 15316.4,
+      "tax": 2336.4,
+      "discount": 0,
+      "paymentMode": "UPI",
+      "lines": [
+        {
+          "batch": "SSD-NVME-1TB-S98",
+          "discount": 0,
+          "name": "Samsung 980 NVMe SSD 1TB",
+          "barcode": "8909002",
+          "rate": 6490,
+          "qty": 2,
+          "productId": 2,
+          "gstRate": 18
+        }
+      ],
+      "createdAt": "2026-05-31T06:10:33.034Z",
+      "cancelledAt": "2026-05-31T06:10:33.080Z",
+      "cancelReason": "Customer changed requirement"
+    },
+    {
+      "id": 2,
+      "invoiceNo": "INV-1002",
+      "status": "CANCELLED",
+      "customerId": 1,
+      "paymentMode": "Cash",
+      "subtotal": 22630,
+      "tax": 4073.4,
+      "discount": 0,
+      "grandTotal": 26703.4,
+      "lines": [
+        {
+          "productId": 1,
+          "name": "Corsair Vengeance 16GB DDR5 RAM",
+          "barcode": "8909001",
+          "batch": "RAM-DDR5-16-CV",
+          "warranty": "Lifetime warranty",
+          "qty": 1,
+          "rate": 4890,
+          "cost": 3950,
+          "gstRate": 18,
+          "discount": 0
+        },
+        {
+          "productId": 2,
+          "name": "Samsung 980 NVMe SSD 1TB",
+          "barcode": "8909002",
+          "batch": "SSD-NVME-1TB-S98",
+          "warranty": "5 year warranty",
+          "qty": 1,
+          "rate": 6490,
+          "cost": 5320,
+          "gstRate": 18,
+          "discount": 0
+        },
+        {
+          "productId": 3,
+          "name": "ASUS Prime B760M Motherboard",
+          "barcode": "8909003",
+          "batch": "MB-B760M-AP",
+          "warranty": "3 year warranty",
+          "qty": 1,
+          "rate": 11250,
+          "cost": 9300,
+          "gstRate": 18,
+          "discount": 0
+        }
+      ],
+      "createdAt": "2026-05-31T06:33:20.478Z",
+      "cancelledAt": "2026-05-31T06:40:38.525Z",
+      "cancelReason": "Customer requested cancellation"
+    },
+    {
+      "id": 3,
+      "invoiceNo": "INV-1003",
+      "status": "CANCELLED",
+      "customerId": 1,
+      "paymentMode": "Cash",
+      "subtotal": 16480,
+      "tax": 2966.3999999999996,
+      "discount": 0,
+      "grandTotal": 19446.4,
+      "lines": [
+        {
+          "productId": 7,
+          "name": "Cooler Master 550W SMPS",
+          "barcode": "8909007",
+          "batch": "PSU-550W-CM",
+          "warranty": "5 year warranty",
+          "qty": 1,
+          "rate": 3990,
+          "cost": 3150,
+          "gstRate": 18,
+          "discount": 0
+        },
+        {
+          "productId": 6,
+          "name": "Dell 24 Inch FHD Monitor",
+          "barcode": "8909006",
+          "batch": "MON-24FHD-DELL",
+          "warranty": "3 year warranty",
+          "qty": 1,
+          "rate": 12490,
+          "cost": 10100,
+          "gstRate": 18,
+          "discount": 0
+        }
+      ],
+      "createdAt": "2026-05-31T06:35:12.604Z",
+      "cancelledAt": "2026-05-31T06:35:25.829Z",
+      "cancelReason": "Customer requested cancellation"
+    },
+    {
+      "id": 4,
+      "invoiceNo": "INV-1004",
+      "status": "SAVED",
+      "customerId": 2,
+      "paymentMode": "Cash",
+      "subtotal": 16140,
+      "tax": 2905.2,
+      "discount": 0,
+      "grandTotal": 19045.2,
+      "lines": [
+        {
+          "productId": 1,
+          "name": "Corsair Vengeance 16GB DDR5 RAM",
+          "barcode": "8909001",
+          "batch": "RAM-DDR5-16-CV",
+          "warranty": "Lifetime warranty",
+          "qty": 1,
+          "rate": 4890,
+          "cost": 3950,
+          "gstRate": 18,
+          "discount": 0
+        },
+        {
+          "productId": 3,
+          "name": "ASUS Prime B760M Motherboard",
+          "barcode": "8909003",
+          "batch": "MB-B760M-AP",
+          "warranty": "3 year warranty",
+          "qty": 1,
+          "rate": 11250,
+          "cost": 9300,
+          "gstRate": 18,
+          "discount": 0
+        }
+      ],
+      "createdAt": "2026-05-31T14:23:31.855Z"
+    }
+  ],
+  "purchaseEntries": [
+    {
+      "mode": "purchase",
+      "fileName": "Wholesale_Grocery_Bill_Sample-1.png",
+      "supplier": "TechZone Distributor",
+      "confidence": 98,
+      "gst": 17640,
+      "amount": 115640,
+      "items": [
+        {
+          "barcode": "8909021",
+          "name": "Crucial DDR4 8GB RAM",
+          "qty": 20,
+          "batch": "RAM-DDR4-8-CR",
+          "expiry": "Lifetime warranty",
+          "cost": 1450,
+          "mrp": 1990,
+          "gstRate": 18,
+          "reorderPoint": 8
+        },
+        {
+          "barcode": "8909022",
+          "name": "WD Blue NVMe SSD 500GB",
+          "qty": 16,
+          "batch": "SSD-NVME-500-WD",
+          "expiry": "5 year warranty",
+          "cost": 2650,
+          "mrp": 3490,
+          "gstRate": 18,
+          "reorderPoint": 6
+        },
+        {
+          "barcode": "8909023",
+          "name": "USB-C Multiport Hub",
+          "qty": 12,
+          "batch": "HUB-USBC-7IN1",
+          "expiry": "1 year warranty",
+          "cost": 1150,
+          "mrp": 1790,
+          "gstRate": 18,
+          "reorderPoint": 5
+        }
+      ],
+      "id": 1,
+      "createdAt": "2026-05-31T14:16:42.320Z"
+    },
+    {
+      "mode": "purchase",
+      "fileName": "ChatGPT Image May 30, 2026, 02_59_59 PM.png",
+      "supplier": "TechZone Distributor",
+      "confidence": 98,
+      "gst": 17640,
+      "amount": 115640,
+      "items": [
+        {
+          "barcode": "8909021",
+          "name": "Crucial DDR4 8GB RAM",
+          "qty": 20,
+          "batch": "RAM-DDR4-8-CR",
+          "expiry": "Lifetime warranty",
+          "cost": 1450,
+          "mrp": 1990,
+          "gstRate": 18,
+          "reorderPoint": 8
+        },
+        {
+          "barcode": "8909022",
+          "name": "WD Blue NVMe SSD 500GB",
+          "qty": 16,
+          "batch": "SSD-NVME-500-WD",
+          "expiry": "5 year warranty",
+          "cost": 2650,
+          "mrp": 3490,
+          "gstRate": 18,
+          "reorderPoint": 6
+        },
+        {
+          "barcode": "8909023",
+          "name": "USB-C Multiport Hub",
+          "qty": 12,
+          "batch": "HUB-USBC-7IN1",
+          "expiry": "1 year warranty",
+          "cost": 1150,
+          "mrp": 1790,
+          "gstRate": 18,
+          "reorderPoint": 5
+        }
+      ],
+      "id": 2,
+      "createdAt": "2026-06-01T09:00:20.143Z"
+    },
+    {
+      "supplier": "Auto Stock System",
+      "amount": 2360,
+      "gst": 424.8,
+      "confidence": 100,
+      "items": [
+        {
+          "barcode": "8909004",
+          "name": "Logitech G102 Gaming Mouse",
+          "qty": 2,
+          "cost": 1180,
+          "mrp": 1695,
+          "gstRate": 18,
+          "batch": "MOU-G102-LG",
+          "expiry": "2 year warranty"
+        }
+      ],
+      "id": 3,
+      "createdAt": "2026-06-06T14:00:45.427Z"
+    },
+    {
+      "supplier": "Auto Stock System",
+      "amount": 17050,
+      "gst": 3069,
+      "confidence": 100,
+      "items": [
+        {
+          "barcode": "8909001",
+          "name": "Corsair Vengeance 16GB DDR5 RAM",
+          "qty": 2,
+          "cost": 3950,
+          "mrp": 4890,
+          "gstRate": 18,
+          "batch": "RAM-DDR5-16-CV",
+          "expiry": "Lifetime warranty"
+        },
+        {
+          "barcode": "8909002",
+          "name": "Samsung 980 NVMe SSD 1TB",
+          "qty": 1,
+          "cost": 5320,
+          "mrp": 6490,
+          "gstRate": 18,
+          "batch": "SSD-NVME-1TB-S98",
+          "expiry": "5 year warranty"
+        },
+        {
+          "barcode": "8909004",
+          "name": "Logitech G102 Gaming Mouse",
+          "qty": 1,
+          "cost": 1180,
+          "mrp": 1695,
+          "gstRate": 18,
+          "batch": "MOU-G102-LG",
+          "expiry": "2 year warranty"
+        },
+        {
+          "barcode": "8909022",
+          "name": "WD Blue NVMe SSD 500GB",
+          "qty": 1,
+          "cost": 2650,
+          "mrp": 3490,
+          "gstRate": 18,
+          "batch": "SSD-NVME-500-WD",
+          "expiry": "5 year warranty"
+        }
+      ],
+      "id": 4,
+      "createdAt": "2026-06-06T14:14:49.116Z"
+    }
+  ],
+  "gstPayments": [
+    {
+      "receiptNo": "GST-09039190",
+      "amount": 28460,
+      "status": "PAID",
+      "mode": "UPI / GSTN demo",
+      "paidAt": "2026-05-31T06:30:39.190Z"
+    },
+    {
+      "receiptNo": "GST-09044021",
+      "amount": 28460,
+      "status": "PAID",
+      "mode": "UPI / GSTN demo",
+      "paidAt": "2026-05-31T06:30:44.021Z"
+    },
+    {
+      "receiptNo": "GST-09619762",
+      "amount": 2048.4,
+      "status": "PAID",
+      "mode": "UPI / GSTN demo",
+      "paidAt": "2026-05-31T06:40:19.762Z"
+    },
+    {
+      "receiptNo": "GST-09799248",
+      "amount": 2048.4,
+      "status": "PAID",
+      "mode": "UPI / GSTN demo",
+      "paidAt": "2026-05-31T06:43:19.248Z"
+    }
+  ],
+  "adviceHistory": []
+}
